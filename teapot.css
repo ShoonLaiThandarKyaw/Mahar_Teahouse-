@@ -1,0 +1,369 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f8f4ee;
+  color: #2f2f2f;
+}
+/* Navbar */
+nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  /* box-shadow: 0 5px 15px rgba(0, 0, 0, .3); */
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+#img {
+  width: 55px;
+  margin-right: 15px;
+}
+
+.logo h2 {
+  font-family: "Cinzel", serif;
+  color: #d4af37;
+  font-size: 30px;
+}
+
+.logo span {
+  display: block;
+  font-size: 12px;
+  color: white;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 35px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #d4af37;
+}
+
+/* Hero */
+
+.hero {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("./Mahar Images/Mahar Images/tea_garden.jpg") no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.hero-content {
+  color: white;
+  max-width: 850px;
+}
+
+.hero h1 {
+  font-family: "Cinzel", serif;
+  font-size: 70px;
+  margin-bottom: 20px;
+  color: #ffd700;
+}
+
+.hero h3 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 45px;
+  background: #d4af37;
+  color: white;
+  text-decoration: none;
+  border-radius: 40px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: #0c3b2e;
+}
+
+/* Section */
+
+section {
+  padding: 90px 8%;
+}
+
+.section-title {
+  text-align: center;
+  font-family: "Cinzel", serif;
+  font-size: 42px;
+  color: #0c3b2e;
+  margin-bottom: 15px;
+}
+
+.section-sub {
+  text-align: center;
+  color: #777;
+  margin-bottom: 60px;
+}
+
+/* Tea Collection */
+
+.tea-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+.tea-card {
+  padding: 30px;
+  text-align: center;
+  border-radius: 15px;
+  transition: 0.4s;
+}
+
+.tea-card:hover {
+  transform: translateY(-12px);
+}
+
+.tea-card img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #d4af37;
+  margin-bottom: 25px;
+}
+
+.tea-card h3 {
+  font-family: "Cinzel", serif;
+  margin-bottom: 10px;
+  color: #0c3b2e;
+}
+
+.tea-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.7;
+}
+
+/* ---------- Royal Tea Sets ---------- */
+
+.royal-card {
+  display: flex;
+  background: white;
+  margin: 30px 0;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.royal-card img {
+  width: 320px;
+  height: 230px;
+  object-fit: cover;
+}
+
+.royal-text {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.royal-text h3, .accessory h3, .why-grid div h3{
+    margin-bottom: 10px;
+}
+/* ---------- Accessories ---------- */
+
+.accessories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.accessory {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.accessory img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.accessory h3 {
+  margin-top: 20px;
+}
+
+/* ---------- Snacks ---------- */
+
+.snack-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.snack img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.snack h3{
+    margin: 15px 0px;
+}
+
+.snack p{
+    margin-right: 5px;
+}
+/* ---------- Why ---------- */
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+  margin-top: 50px;
+}
+
+.why-grid div {
+  background: white;
+  padding: 30px;
+  border-left: 6px solid #d4af37;
+}
+
+/* ---------- Services ---------- */
+
+.service-table {
+  width: 100%;
+  margin: 0px 50px;
+  border-collapse: collapse;
+}
+
+.service-table td {
+  padding: 18px 5px;
+  border: none;
+}
+
+.service-table tr {
+  border-bottom: 1px solid #ddd;
+}
+
+.service-table td:first-child {
+  width: 30%;
+  font-weight: bold;
+  color: #0c3b2e;
+}
+
+/* ---------- Footer ---------- */
+
+.footer {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 30px;
+  background: #0c3b2e;
+  color: white;
+  text-align: left;
+  padding: 40px 10px;
+}
+
+.footer-left h2{
+  font-family: "Cinzel", serif;
+  color: #d4af37;
+  font-size: 30px;
+}
+
+.footer-right ul li{
+    margin-bottom: 10px;
+}
+/* Responsive */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+  /* .logo-text h2{font-size:24px;} */
+  nav .logo-text,
+  nav ul {
+    display: none;
+  }
+  .hero h1 {
+    font-size: 38px;
+    margin-top: 20px;
+  }
+  .hero h3 {
+    font-size: 22px;
+  }
+
+  .royal-card {
+    flex-direction: column;
+  }
+
+  .royal-card img {
+    width: 100%;
+    height: 220px;
+  }
+
+  .accessories,
+  .snack-grid,
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-table {
+    margin: 0;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-left,
+  .footer-right {
+    width: 100% !important;
+    margin: 0 !important;
+  }
+}
